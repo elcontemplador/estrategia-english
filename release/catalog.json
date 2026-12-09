@@ -3,6 +3,33 @@
   "status": "published",
   "articles": [
     {
+      "id": "167",
+      "issue_number": 167,
+      "title": "AI is already finding cracks in the mathematics that protects the internet",
+      "description": "Why change cryptography now if there is no immediate danger? Fernando Nieto Lobato considers what a council should ask before buying 50,000 water meters.",
+      "author": {
+        "name": "Fernando Nieto Lobato",
+        "url": "https://www.fernandonieto.es/"
+      },
+      "original_url": "https://estrategiabyaleph.substack.com/p/estrategia-167-criptografia-en-tiempos",
+      "original_date": "2026-12-09",
+      "topics": [
+        "government",
+        "futures",
+        "sovereignty"
+      ],
+      "genre": "analysis",
+      "url": "https://elcontemplador.github.io/estrategia-english/essays/167/",
+      "inLanguage": "en-GB",
+      "markdown_url": "https://elcontemplador.github.io/estrategia-english/text/167.md",
+      "english_publication_date": "2026-12-09",
+      "english_modified_date": null,
+      "status": "published",
+      "author_profiles": [
+        "https://elcontemplador.github.io/estrategia-english/people/fernando-nieto-lobato/"
+      ]
+    },
+    {
       "id": "165",
       "issue_number": 165,
       "title": "Beyond the manifestos: five principles for governing artificial intelligence",

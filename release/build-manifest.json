@@ -1,10 +1,11 @@
 {
   "mode": "public",
   "base_url": "https://elcontemplador.github.io/estrategia-english/",
-  "built_at": "2026-11-26T09:52:14.871787+00:00",
+  "built_at": "2026-12-09T18:52:14.125104+00:00",
   "human_approval": "approved",
-  "article_count": 162,
+  "article_count": 163,
   "article_ids": [
+    "167",
     "165",
     "164",
     "163",
@@ -169,6 +170,7 @@
     "001"
   ],
   "source_hashes": {
+    "167": "ceee5c16d295a0debcf0d13a970a3b416e588ef9a29374b660b6e2f052e23513",
     "165": "4b49fc16fdf2e5c382e633c39b543070aac35867a9b9bd1ba8d7e55d4b0d706a",
     "164": "db60611bb82108b4a986e42921b614427b9a0ae1e262bf1ce8ebc76185704052",
     "163": "11a616fc73aaafd1a07d4abd58d59e8007f1b1829aa62167ef8a351246bdeb09",
@@ -402,6 +404,7 @@
     "assets/images/164-05.png",
     "assets/images/165-01.png",
     "assets/images/165e7994-0635-4a30-81b4-73b8b0ad49fc_633x418.png",
+    "assets/images/167-01.png",
     "assets/images/16a83e02-0ba1-475b-be60-c2fe7c7328e7_876x1173.png",
     "assets/images/16ad18c7-5619-4ad0-93b5-4a46ca6c61fd_909x1483.png",
     "assets/images/176d1ce3-52ee-4a00-b7bf-0d76641be59f_1456x816.png",
@@ -1860,6 +1863,9 @@
     "assets/optimized/images/b2d0ceb7e27e1f1567880a1b935ca82eb0af2c53a48bc57ac4afad5d033b3976-w1024.webp",
     "assets/optimized/images/b2d0ceb7e27e1f1567880a1b935ca82eb0af2c53a48bc57ac4afad5d033b3976-w480.webp",
     "assets/optimized/images/b2d0ceb7e27e1f1567880a1b935ca82eb0af2c53a48bc57ac4afad5d033b3976-w960.webp",
+    "assets/optimized/images/b30c9ef324bd1c3f6cc414ab8c922845b12d72949bd47f66c83db1e96c1957fa-w1440.webp",
+    "assets/optimized/images/b30c9ef324bd1c3f6cc414ab8c922845b12d72949bd47f66c83db1e96c1957fa-w480.webp",
+    "assets/optimized/images/b30c9ef324bd1c3f6cc414ab8c922845b12d72949bd47f66c83db1e96c1957fa-w960.webp",
     "assets/optimized/images/b383cc8453e10b8e6bcb844d895c2ca109761ca04483e267019e534e01574007-w480.webp",
     "assets/optimized/images/b383cc8453e10b8e6bcb844d895c2ca109761ca04483e267019e534e01574007-w807.webp",
     "assets/optimized/images/b386d76d1dca278175ac6f96b1fe6ad931a10580d3eb90267daec0b0ef2d8af5-w480.webp",
@@ -2426,6 +2432,7 @@
     "assets/social/163.jpg",
     "assets/social/164.jpg",
     "assets/social/165.jpg",
+    "assets/social/167.jpg",
     "assets/social/english-edition.jpg",
     "catalog.json",
     "essays/001/index.html",
@@ -2590,6 +2597,7 @@
     "essays/163/index.html",
     "essays/164/index.html",
     "essays/165/index.html",
+    "essays/167/index.html",
     "essays/index.html",
     "feed.xml",
     "follow/index.html",
@@ -2798,6 +2806,7 @@
     "text/163.md",
     "text/164.md",
     "text/165.md",
+    "text/167.md",
     "topics/democracy/index.html",
     "topics/futures/index.html",
     "topics/government/index.html",
@@ -2808,6 +2817,7 @@
     "topics/work/index.html"
   ],
   "editorial_hashes": {
+    "167": "762086abd115b8bf6ade20840ce1ceb24718a52328bb3cb797ac2d63a92719db",
     "165": "a8feeff64308cc1974872b1033a91609b550de6c2a6b3c86f1c4734b855d8dee",
     "164": "29ba4ef8c1afcab288f8fca21bf3d1ce2e7e9c5b5d898e16141413c4c9f18f21",
     "163": "5617e6e26e9b3c707aaa8489ffb6f1fb95fa8327a3711d4082739f144039b93f",
@@ -2976,6 +2986,7 @@
     "people.json": "dc3728abe9e0c9620a595c5afbf88fa70f2d3557fa9ef48b2c158118104047b2"
   },
   "english_publication_dates": {
+    "167": "2026-12-09",
     "165": "2026-11-26",
     "164": "2026-11-19",
     "163": "2026-11-12",
