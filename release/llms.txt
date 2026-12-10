@@ -176,6 +176,17 @@ This archive translates only the main articles. The original Spanish newsletter 
 - [Catalogue](https://elcontemplador.github.io/estrategia-english/catalog.json)
 - [About](https://elcontemplador.github.io/estrategia-english/about/)
 
+## Reading guide by question
+
+- [Who should be in charge of AI in government?](https://elcontemplador.github.io/estrategia-english/questions/#government)
+- [What should a public agency put in place before introducing AI?](https://elcontemplador.github.io/estrategia-english/questions/#public-services)
+- [How can election teams check a disputed claim before responding?](https://elcontemplador.github.io/estrategia-english/questions/#election-claims)
+- [What does a country need to control to make its own AI decisions?](https://elcontemplador.github.io/estrategia-english/questions/#sovereignty)
+- [Who benefits when AI changes the work people do?](https://elcontemplador.github.io/estrategia-english/questions/#work)
+- [How can people use AI without giving up independent judgement?](https://elcontemplador.github.io/estrategia-english/questions/#judgement)
+- [What can a simulated election campaign teach us about AI?](https://elcontemplador.github.io/estrategia-english/questions/#campaigns)
+- [How can governments plan when the pace of AI progress is uncertain?](https://elcontemplador.github.io/estrategia-english/questions/#uncertainty)
+
 ## People and editorial context
 
 - [People](https://elcontemplador.github.io/estrategia-english/people/)

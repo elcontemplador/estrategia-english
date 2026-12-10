@@ -1,7 +1,7 @@
 {
   "mode": "public",
   "base_url": "https://elcontemplador.github.io/estrategia-english/",
-  "built_at": "2026-12-10T09:29:38.043597+00:00",
+  "built_at": "2026-12-10T09:58:53.989519+00:00",
   "human_approval": "approved",
   "article_count": 164,
   "article_ids": [
@@ -2654,6 +2654,7 @@
     "people/sofia-garcia-morales/index.html",
     "people/steeven-johannes-flor-pio/index.html",
     "people/valentina-silva-schmidt/index.html",
+    "questions/index.html",
     "robots.txt",
     "search-index.json",
     "sitemap.xml",
