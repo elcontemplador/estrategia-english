@@ -63,6 +63,12 @@ def run(folder):
             image = {'url': manifest['base_url'] + 'assets/social/english-edition.jpg'}
             check(image_size(base/'assets/social/english-edition.jpg') == (1200,630), f'{path}: landscape edition sharing card')
             check(p.meta.get('og:image:width') == ['1200'] and p.meta.get('og:image:height') == ['630'], f'{path}: edition sharing dimensions')
+        if path.relative_to(base).as_posix() == 'people/fernando-nieto-lobato/index.html':
+            image = {'url': manifest['base_url'] + 'assets/fernando-nieto-lobato.jpg'}
+            profile = next(s for s in p.jsonld if s.get('@type') == 'ProfilePage')
+            check(profile['mainEntity'].get('image') == image['url'] == profile['primaryImageOfPage']['url'], 'Founder portrait in structured data')
+            check(any(img.get('alt') == 'Fernando Nieto Lobato' and img.get('src','').endswith('/fernando-nieto-lobato.jpg') for img in p.images), 'Visible founder portrait')
+            check(image_size(base/'assets/fernando-nieto-lobato.jpg') == (696,696), 'Founder portrait dimensions')
         check(p.meta.get("og:image")==[image.get('url') or manifest["base_url"]+"assets/estrategia-header.png"],f"{path}: absolute social image matches article or edition preview")
         check(p.meta.get('twitter:image')==p.meta.get('og:image'),f'{path}: consistent social previews')
         check(bool(p.meta.get("og:image:alt",[""])[0]),f"{path}: social image description")
