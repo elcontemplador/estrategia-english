@@ -3,6 +3,60 @@
   "status": "published",
   "articles": [
     {
+      "id": "169",
+      "issue_number": 169,
+      "title": "How much science can fit into a year?",
+      "description": "Fernando Nieto Lobato reflects on AI-driven scientific discovery, faster experimentation, citizen researchers and the value of treatments arriving sooner.",
+      "author": {
+        "name": "Fernando Nieto Lobato",
+        "url": "https://www.fernandonieto.es/"
+      },
+      "original_url": "https://estrategiabyaleph.substack.com/p/estrategia-169-y-si-llegamos-a-tiempo",
+      "original_date": "2026-12-23",
+      "topics": [
+        "futures",
+        "learning",
+        "government"
+      ],
+      "genre": "analysis",
+      "url": "https://elcontemplador.github.io/estrategia-english/essays/169/",
+      "inLanguage": "en-GB",
+      "markdown_url": "https://elcontemplador.github.io/estrategia-english/text/169.md",
+      "english_publication_date": "2026-12-23",
+      "english_modified_date": null,
+      "status": "published",
+      "author_profiles": [
+        "https://elcontemplador.github.io/estrategia-english/people/fernando-nieto-lobato/"
+      ]
+    },
+    {
+      "id": "168",
+      "issue_number": 168,
+      "title": "2026, the year artificial intelligence sent (my) productivity soaring",
+      "description": "Fernando Nieto Lobato estimates the work AI helped him do in 2026 and considers cognitive overload, employment, income and the distribution of productivity gains.",
+      "author": {
+        "name": "Fernando Nieto Lobato",
+        "url": "https://www.fernandonieto.es/"
+      },
+      "original_url": "https://estrategiabyaleph.substack.com/p/estrategia-168-quince-personas-y",
+      "original_date": "2026-12-16",
+      "topics": [
+        "work",
+        "government",
+        "futures"
+      ],
+      "genre": "analysis",
+      "url": "https://elcontemplador.github.io/estrategia-english/essays/168/",
+      "inLanguage": "en-GB",
+      "markdown_url": "https://elcontemplador.github.io/estrategia-english/text/168.md",
+      "english_publication_date": "2026-12-23",
+      "english_modified_date": null,
+      "status": "published",
+      "author_profiles": [
+        "https://elcontemplador.github.io/estrategia-english/people/fernando-nieto-lobato/"
+      ]
+    },
+    {
       "id": "167",
       "issue_number": 167,
       "title": "AI is already finding cracks in the mathematics that protects the internet",

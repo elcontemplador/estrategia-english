@@ -6,6 +6,8 @@ This archive translates only the main articles. The original Spanish newsletter 
 
 ## Articles
 
+- [How much science can fit into a year?](https://elcontemplador.github.io/estrategia-english/essays/169/): Fernando Nieto Lobato reflects on AI-driven scientific discovery, faster experimentation, citizen researchers and the value of treatments arriving sooner.
+- [2026, the year artificial intelligence sent (my) productivity soaring](https://elcontemplador.github.io/estrategia-english/essays/168/): Fernando Nieto Lobato estimates the work AI helped him do in 2026 and considers cognitive overload, employment, income and the distribution of productivity gains.
 - [AI is already finding cracks in the mathematics that protects the internet](https://elcontemplador.github.io/estrategia-english/essays/167/): Why change cryptography now if there is no immediate danger? Fernando Nieto Lobato considers what a council should ask before buying 50,000 water meters.
 - [Who is in charge of AI in European governments?](https://elcontemplador.github.io/estrategia-english/essays/166/): Who sets AI priorities, who has the budget and who can intervene? Fernando Nieto Lobato compares all 27 EU governments and five ways to organise the work.
 - [Beyond the manifestos: five principles for governing artificial intelligence](https://elcontemplador.github.io/estrategia-english/essays/165/): Fernando Nieto Lobato sets out five principles for governing artificial intelligence, from equal access and welfare to European capacity and public administration.
