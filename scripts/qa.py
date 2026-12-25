@@ -42,7 +42,15 @@ def run(folder):
         nonlocal checks
         checks+=1
         if not condition:errors.append(message)
+    verification = ROOT / "verification" / "googleb2ff1a2902dd2644.html"
+    if manifest["mode"] == "public":
+        check((base / verification.name).is_file(), "Google verification file present")
     for path in base.rglob("*.html"):
+        if path == base / verification.name:
+            check(path.read_bytes() == verification.read_bytes() ==
+                  b"google-site-verification: " + verification.name.encode("ascii"),
+                  "Google verification file matches the supplied bytes")
+            continue
         p=Page();text=path.read_text(encoding="utf-8");p.feed(text);pages[path.resolve()]=p
         check(p.h1==1,f"{path}: h1 count {p.h1}")
         check(p.lang=="en-GB",f"{path}: language")

@@ -104,6 +104,9 @@ def main():
     if output.exists(): shutil.rmtree(output)
     output.mkdir(parents=True)
     shutil.copytree(ROOT/"assets",output/"assets")
+    verification = ROOT / "verification" / "googleb2ff1a2902dd2644.html"
+    if not review and verification.is_file():
+        shutil.copyfile(verification, output / verification.name)
     home_social_preview = edition_card(output, base)
     def url(route=""):
         return prefix+route
