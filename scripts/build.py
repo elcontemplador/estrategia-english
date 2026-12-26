@@ -107,6 +107,11 @@ def main():
     verification = ROOT / "verification" / "googleb2ff1a2902dd2644.html"
     if not review and verification.is_file():
         shutil.copyfile(verification, output / verification.name)
+    if not review:
+        for key_file in (ROOT / 'verification').glob('*.txt'):
+            if not re.fullmatch(r'[a-f0-9]{32}\.txt', key_file.name) or key_file.read_text(encoding='ascii') != key_file.stem:
+                raise ValueError('Invalid IndexNow verification file')
+            shutil.copyfile(key_file, output / key_file.name)
     home_social_preview = edition_card(output, base)
     def url(route=""):
         return prefix+route
