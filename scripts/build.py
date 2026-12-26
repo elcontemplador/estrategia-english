@@ -107,6 +107,9 @@ def main():
     verification = ROOT / "verification" / "googleb2ff1a2902dd2644.html"
     if not review and verification.is_file():
         shutil.copyfile(verification, output / verification.name)
+    bing_verification = ROOT / "verification" / "BingSiteAuth.xml"
+    if not review and bing_verification.is_file():
+        shutil.copyfile(bing_verification, output / bing_verification.name)
     if not review:
         for key_file in (ROOT / 'verification').glob('*.txt'):
             if not re.fullmatch(r'[a-f0-9]{32}\.txt', key_file.name) or key_file.read_text(encoding='ascii') != key_file.stem:
