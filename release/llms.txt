@@ -187,6 +187,9 @@ This archive translates only the main articles. The original Spanish newsletter 
 - [Who benefits when AI changes the work people do?](https://elcontemplador.github.io/estrategia-english/questions/#work)
 - [How can people use AI without giving up independent judgement?](https://elcontemplador.github.io/estrategia-english/questions/#judgement)
 - [What can a simulated election campaign teach us about AI?](https://elcontemplador.github.io/estrategia-english/questions/#campaigns)
+- [Can AI help governments listen to citizens?](https://elcontemplador.github.io/estrategia-english/questions/#citizen-voices)
+- [Who should benefit from AI-driven productivity gains?](https://elcontemplador.github.io/estrategia-english/questions/#productivity)
+- [How can governments get scientific breakthroughs to patients sooner?](https://elcontemplador.github.io/estrategia-english/questions/#science)
 - [How can governments plan when the pace of AI progress is uncertain?](https://elcontemplador.github.io/estrategia-english/questions/#uncertainty)
 
 ## People and editorial context

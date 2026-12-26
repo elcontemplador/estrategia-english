@@ -180,7 +180,7 @@ def main():
     guide_link = '<a class="text-link" href="'+url('questions/')+'">Browse by question →</a>' if groups else ''
     if groups:
         guide_title = 'Questions about AI, politics and government'
-        guide_desc = 'Explore the English archive of estrategIA through questions about public services, elections, work and AI governance. Each reading guide links to the dated Spanish originals.'
+        guide_desc = 'Explore the English archive of estrategIA through questions about public services, elections, work, science and AI governance. Each reading guide links to the dated Spanish originals.'
         selected_guides = [r for *_,entries in groups for r,_ in entries]
         page('questions/',guide_title,guide_desc,render_guides(groups,url,date_label,author_label),'Topics',
              collection_schema(guide_title,guide_desc,base+'questions/',selected_guides,config,base))
@@ -312,6 +312,11 @@ For the original presentation of the publication and its editorial approach, [re
         rendered=rendered.replace('<table>', '<p class="table-hint">Scroll across the table to read all columns.</p><table tabindex="0" aria-label="Data table; scroll horizontally to read all columns">')
         if re.search(r"<(?:script|iframe|form)\b|\son\w+\s*=|javascript:",rendered,re.I):
             raise ValueError("Unsafe HTML in article "+r["id"])
+        if r['issue_number'] == 160:
+            opening = '<p>A case in point: during an election campaign'
+            if rendered.count(opening) != 1:
+                raise ValueError('Issue 160: verify the passage on listening to voters.')
+            rendered = rendered.replace(opening, '<p id="listening-to-citizens">' + opening[3:])
         rendered=rewrite_references(rendered,records,prefix)
         rendered=enhance_images(rendered,output,prefix,ROOT/'data/media-cache')
         r['images']=article_images(rendered,base)
@@ -369,6 +374,8 @@ For the original presentation of the publication and its editorial approach, [re
     for route in ([] if review else routes):
         node=ET.SubElement(sitemap,"url"); ET.SubElement(node,"loc").text=base+route
         article=next((r for r in records if r["route"]==route),None)
+        if route == 'questions/':
+            ET.SubElement(node, "lastmod").text = "2026-12-26"
         if article: ET.SubElement(node,"lastmod").text=article.get("english_modified_date") or article["english_publication_date"]
     write("sitemap.xml",ET.tostring(sitemap,encoding="unicode",xml_declaration=True))
     feed=ET.Element("feed",xmlns="http://www.w3.org/2005/Atom")
